@@ -1,0 +1,25 @@
+Nombre_Articulo;Tipo_Activo;Fabricante;Modelo;Proveedor;Codigo_Proveedor;Precio_Unitario
+Laptop Dell Latitude 5450 Core Ultra 5;Computer;Dell;Latitude 5450;TechCore Distribuciones SA;TC-DELL-5450;17500
+Laptop Dell Latitude 7450 Core Ultra 7;Computer;Dell;Latitude 7450;TechCore Distribuciones SA;TC-DELL-7450;24800
+Laptop Lenovo ThinkPad T14 Gen 5;Computer;Lenovo;ThinkPad T14 G5;TechCore Distribuciones SA;TC-LEN-T14G5;21900
+Desktop Dell OptiPlex 7020 SFF i5;Computer;Dell;OptiPlex 7020 SFF;TechCore Distribuciones SA;TC-DELL-7020;14200
+Workstation HP ZBook Power 16 G11;Computer;HP;ZBook Power 16 G11;TechCore Distribuciones SA;TC-HP-ZBP16;32500
+MacBook Pro 14 M3 Pro 18GB;Computer;Apple;MacBook Pro 14 M3;TechCore Distribuciones SA;TC-APL-MBP14;38900
+Switch Cisco Catalyst 1200 24 Puertos PoE;NetworkEquipment;Cisco;Catalyst 1200-24P;Redes y Conectividad Global MX;RC-CIS-1200;19800
+Switch Aruba Instant On 1930 48 Puertos;NetworkEquipment;HPE Aruba;Instant On 1930 48G;Redes y Conectividad Global MX;RC-ARU-1930;23400
+Access Point Ubiquiti UniFi U6 Pro;NetworkEquipment;Ubiquiti;UniFi U6 Pro;Redes y Conectividad Global MX;RC-UBI-U6P;3950
+Firewall Fortinet FortiGate 40F;NetworkEquipment;Fortinet;FortiGate 40F;Redes y Conectividad Global MX;RC-FOR-40F;16500
+Router MikroTik RB5009UG+S+IN;NetworkEquipment;MikroTik;RB5009UG;Redes y Conectividad Global MX;RC-MIK-5009;5800
+Switch TP-Link Omada SG2210MP 8P PoE;NetworkEquipment;TP-Link;TL-SG2210MP;Redes y Conectividad Global MX;RC-TPL-2210;3200
+Monitor Dell UltraSharp 24 U2424H IPS;Monitor;Dell;UltraSharp U2424H;VisionPro Monitores y Pantallas;VP-DELL-24H;5400
+Monitor Dell Pro 27 P2725H Full HD;Monitor;Dell;Pro P2725H;VisionPro Monitores y Pantallas;VP-DELL-27H;4600
+Monitor LG UltraFine 27 4K UHD USB-C;Monitor;LG;27UP850N-W;VisionPro Monitores y Pantallas;VP-LG-274K;8200
+Monitor Samsung ViewFinity S6 32 QHD;Monitor;Samsung;ViewFinity S60UD;VisionPro Monitores y Pantallas;VP-SAM-32Q;7500
+Monitor HP Series 5 24 FHD;Monitor;HP;Series 5 524sf;VisionPro Monitores y Pantallas;VP-HP-524;3100
+Monitor Asus ProArt Display 27 Calibrado;Monitor;Asus;ProArt PA278QV;VisionPro Monitores y Pantallas;VP-ASU-PA27;8900
+Combo Teclado y Mouse Logitech MK295;Peripheral;Logitech;MK295 Silent;Perifericos y Oficina Inteligente;PO-LOG-MK295;780
+Mouse Ergonomico Logitech MX Master 3S;Peripheral;Logitech;MX Master 3S;Perifericos y Oficina Inteligente;PO-LOG-MX3S;2150
+Docking Station Dell WD19S 180W USB-C;Peripheral;Dell;WD19S 180W;Perifericos y Oficina Inteligente;PO-DELL-WD19;4850
+Diadema Jabra Evolve2 40 USB-C;Peripheral;Jabra;Evolve2 40;Perifericos y Oficina Inteligente;PO-JAB-EV40;2650
+Webcam Logitech Brio 4K Pro;Peripheral;Logitech;Brio 4K Pro;Perifericos y Oficina Inteligente;PO-LOG-BRIO;3800
+No-Break APC Back-UPS 1000VA;Peripheral;APC;BX1000M-LM60;Perifericos y Oficina Inteligente;PO-APC-1000;2950

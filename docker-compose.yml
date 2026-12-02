@@ -1,0 +1,41 @@
+services:
+  mariadb:
+    image: mariadb:10.11
+    container_name: glpi_db
+    restart: unless-stopped
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    env_file:
+      - .env
+    volumes:
+      - mariadb_vol:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - glpi_net
+
+  glpi:
+    image: diouxx/glpi:latest
+    container_name: glpi_app
+    restart: unless-stopped
+    depends_on:
+      mariadb:
+        condition: service_healthy
+    environment:
+      - TIMEZONE=${TIMEZONE}
+    ports:
+      - "${GLPI_PORT}:80"
+    volumes:
+      - glpi_vol:/var/www/html/glpi
+    networks:
+      - glpi_net
+
+volumes:
+  mariadb_vol:
+  glpi_vol:
+
+networks:
+  glpi_net:
+    driver: bridge

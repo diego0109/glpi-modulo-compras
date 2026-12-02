@@ -1,9 +1,15 @@
 <?php
-define('PLUGIN_EVALUACIONPROVEEDORES_VERSION', '0.1.0');
+define('PLUGIN_EVALUACIONPROVEEDORES_VERSION', '0.2.0');
 
 function plugin_init_evaluacionproveedores() {
    global $PLUGIN_HOOKS;
    $PLUGIN_HOOKS['csrf_compliant']['evaluacionproveedores'] = true;
+
+   if (Plugin::isPluginActive('evaluacionproveedores')) {
+      Plugin::registerClass('PluginEvaluacionproveedoresEvaluacion', [
+         'addtabon' => ['Supplier']
+      ]);
+   }
 }
 
 function plugin_version_evaluacionproveedores() {
