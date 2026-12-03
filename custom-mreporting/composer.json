@@ -1,0 +1,21 @@
+{
+    "name": "glpi-plugin/mreporting",
+    "require": {
+        "php": ">=8.2",
+        "sboden/odtphp": "^3.2"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "platform": {
+            "php": "8.2.99"
+        },
+        "sort-packages": true,
+        "autoloader-suffix": "PluginMreporting"
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url":  "https://github.com/teclib/odtphp/"
+        }
+    ]
+}
