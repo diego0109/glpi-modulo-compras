@@ -179,6 +179,11 @@ class PluginMreportingOrder extends PluginMreportingBaseclass {
         $typeExpr = "COALESCE(" . implode(", ", $typeParts) . ")";
 
         $userCols = [];
+        if ($DB->tableExists("glpi_plugin_purchaserequest_purchaserequests")
+            && $DB->fieldExists("glpi_plugin_purchaserequest_purchaserequests", "plugin_order_orders_id")
+            && $DB->fieldExists("glpi_plugin_purchaserequest_purchaserequests", "users_id")) {
+            $userCols[] = "(SELECT NULLIF(pr.users_id, 0) FROM glpi_plugin_purchaserequest_purchaserequests pr WHERE pr.plugin_order_orders_id = o.id AND pr.is_deleted = 0 AND pr.users_id > 0 ORDER BY pr.id ASC LIMIT 1)";
+        }
         foreach (["users_id", "users_id_delivery", "users_id_tech"] as $uCol) {
             if ($DB->fieldExists("glpi_plugin_order_orders", $uCol)) {
                 $userCols[] = "NULLIF(o.$uCol, 0)";

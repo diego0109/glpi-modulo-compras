@@ -645,6 +645,7 @@ class PluginMreportingGraphpng extends PluginMreportingGraph
          $max_lines = max($max_lines, substr_count((string)$lbl, "\n") + 1);
       }
       $height = ($max_lines > 1 ? (22 * $max_lines + 18) : 30) * $nb_bar + 80;
+        if ($max_lines > 1 && $width < 920) { $width = 920; }
         if ($dashboard && $height > 380) {
             $height = 380;
         }
@@ -683,11 +684,12 @@ class PluginMreportingGraphpng extends PluginMreportingGraph
             }
 
             //bars
+            $bx1 = ($max_lines > 1) ? 445 : $bx1;
             $index = 0;
             foreach ($datas as $label => $data) {
-                $bx1 = 250;
+                // $bx1 definido arriba
                 $by1 = round(($index + 1) * 1.25 * $height_bar + .05 * $height + 2);
-                $bx2 = $bx1                              + round(($data * ($width - 300)) / $max);
+                $bx2 = $bx1 + round(($data * ($width - ($bx1 + 95))) / $max);
                 $by2 = round($by1                              + $height_bar);
 
                 //createbar
@@ -716,7 +718,7 @@ class PluginMreportingGraphpng extends PluginMreportingGraph
                     $image,
                     $this->fontsize,
                     $this->fontangle,
-                    245 - $textwidth,
+                    ($bx1 - 5) - $textwidth,
                     (int) $by1 + 14,
                     hexdec($this->black),
                     $this->font,
@@ -727,8 +729,8 @@ class PluginMreportingGraphpng extends PluginMreportingGraph
             }
 
             //y axis
-            imageline($image, 250, 40, 250, $height - 20, hexdec($this->black));
-            imageline($image, 251, 40, 251, $height - 20, hexdec($this->black));
+            imageline($image, $bx1, 40, $bx1, $height - 20, hexdec($this->black));
+            imageline($image, $bx1, 40, $bx1, $height - 20, hexdec($this->black));
         }
         $params = ['image' => $image,
             'export'       => $export,
@@ -1500,7 +1502,7 @@ class PluginMreportingGraphpng extends PluginMreportingGraph
                 );
 
                 foreach ($data as $subdata) {
-                    $bx1 = 250;
+                    $bx1 = ($max_lines > 1) ? 445 : 250;
                     $by1 = ($index2 + 1) * 22 + $step + count($labels2) * 14;
                     $bx2 = $bx1               + round(($subdata * ($width - 300)) / $max);
                     $by2 = $by1               + 16;
@@ -1530,8 +1532,8 @@ class PluginMreportingGraphpng extends PluginMreportingGraph
             }
 
             //y axis
-            imageline($image, 250, 40, 250, $height - 6, hexdec($this->black));
-            imageline($image, 251, 40, 251, $height - 6, hexdec($this->black));
+            imageline($image, $bx1, 40, $bx1, $height - 6, hexdec($this->black));
+            imageline($image, $bx1, 40, $bx1, $height - 6, hexdec($this->black));
 
             //legend (align right)
             $index = 0;

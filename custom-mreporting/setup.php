@@ -238,6 +238,6 @@ $LANG["plugin_mreporting"]["Order"]["reportHbarMensualCantidad"]["title"] = "Ór
 $LANG["plugin_mreporting"]["Order"]["reportHbarMensualCantidad"]["desc"] = "Número de pedidos emitidos por mes";
 $LANG["plugin_mreporting"]["Order"]["reportHbarMensualCantidad"]["category"] = "Mensual";
 global $LANG;
-$LANG["plugin_mreporting"]["Order"]["reportHbarProductosVendidosSolicitante"]["title"] = "Productos vendidos y solicitantes (Monto MXN)";
+$LANG["plugin_mreporting"]["Order"]["reportHbarProductosVendidosSolicitante"]["title"] = "Productos comprados y solicitantes (Monto MXN)";
 $LANG["plugin_mreporting"]["Order"]["reportHbarProductosVendidosSolicitante"]["desc"] = "Detalle de productos vendidos (nombre, marca, precio unitario) y usuario solicitante";
 $LANG["plugin_mreporting"]["Order"]["reportHbarProductosVendidosSolicitante"]["category"] = "Productos y Solicitantes";

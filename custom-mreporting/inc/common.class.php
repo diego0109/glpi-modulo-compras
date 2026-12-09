@@ -1309,7 +1309,7 @@ class PluginMreportingCommon extends CommonDBTM
 
                     foreach ($value as $col => $val) {
                         try {
-                            $multipledatas->datas->row($col, ENT_NOQUOTES, 'utf-8');
+                            $multipledatas->datas->row(str_replace('$', '\\$', (string)$col), ENT_NOQUOTES, 'utf-8');
                             $multipledatas->datas->value($val, ENT_NOQUOTES, 'utf-8');
                             $multipledatas->datas->merge();
                         } catch (\Throwable $e) { error_log('ODT multipledatas: ' . $e->getMessage()); }
@@ -1322,7 +1322,7 @@ class PluginMreportingCommon extends CommonDBTM
                 $singledatas->setVars('datas_title', mb_strtoupper(__s('data', 'mreporting')), false, 'utf-8');
                 foreach ($datas as $key => $value) {
                     try {
-                        $singledatas->datas->row($key, ENT_NOQUOTES, 'utf-8');
+                        $singledatas->datas->row(str_replace('$', '\\$', (string)$key), ENT_NOQUOTES, 'utf-8');
                         // format_unit_table
             $unitTbl = trim((string)($params[0]['raw_datas']['unit'] ?? ($params[0]['unit'] ?? '')));
             $valTbl  = is_numeric($value)
